@@ -32,4 +32,17 @@ let fourthProduct = {
 
 shoppingList.push(fourthProduct);
 
+function addItem (list, item, quantity) {
+    let newProduct = {
+        item: item,
+        quantity: quantity,
+        comprado: false
+    }
+    list.push(newProduct)
+    return list;
+}
+
+shoppingList = addItem(shoppingList, "Servilletas", 6)
+
 console.table(shoppingList);
+
